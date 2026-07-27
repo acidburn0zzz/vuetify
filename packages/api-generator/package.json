@@ -15,7 +15,7 @@
   "dependencies": {
     "deepmerge": "^4.0.0",
     "vue": "^2.6.11",
-    "vuetify": "^2.3.10"
+    "vuetify": "^4.1.6"
   },
   "devDependencies": {
     "@babel/node": "^7.5.5",
